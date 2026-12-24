@@ -29,3 +29,5 @@ Setiap video baru kualitasnya wajib naik dari video sebelumnya, cari inovasi sel
 - Desain rumit tapi tersusun rapi, jangan minimalis.
 - Elemen dan animasi dibedakan, tidak disamakan semua.
 - Kotak UI masuk lalu gelap/hilang/diganti/ditimpa kotak lain.
+
+- Judul postingan lebih akademis dan bahasanya keren.
