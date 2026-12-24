@@ -16,7 +16,7 @@ Setiap video baru kualitasnya wajib naik dari video sebelumnya, cari inovasi sel
 9. Masuk berangkas promosi, up otomatis 08.00 WIB urut nomor tanpa konfirmasi ulang.
 
 ## Aturan tetap
-- Durasi baku 30 detik, vertikal 1080x1920, CX=540 tengah layar.
+- Durasi video bisa tambah sesuai jumlah kata naskahnya, tidak dipaksa 30 detik. Vertikal 1080x1920, CX=540 tengah layar.
 - Area aman: atas 250, bawah 480, kiri 65, kanan 190; isi penting di dalam layar aman TikTok/IG, animasi tidak keluar bingkai.
 - Tema warna dan ikon beda tiap seri, tidak sama dua seri berurutan.
 - Logo hanya sketsa D transparan menyesuaikan tema, tanpa background, bentuk asli jangan digambar ulang.
