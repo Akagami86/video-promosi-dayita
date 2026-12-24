@@ -17,16 +17,10 @@ Setiap video baru kualitasnya wajib naik dari video sebelumnya, cari inovasi sel
 ## Aturan tetap
 - Durasi baku 30 detik, vertikal 1080x1920, CX=540 tengah layar.
 - Area aman: atas 250, bawah 480, kiri 65, kanan 190; isi penting di dalam layar aman TikTok/IG, animasi tidak keluar bingkai.
-- Wajib ikon tools + tampilan layar produk simulasi bergerak sinkron suara.
 - Tema warna dan ikon beda tiap seri, tidak sama dua seri berurutan.
-- Hook di awal, demo/hasil nyata dulu, CTA ketik nama tools/klik link bio, tanpa alamat web lengkap, tanpa subtitel.
-- CTA subscribe dalam narasi dan layar.
-- Suara perempuan tidak Lolos. Suara bersih tanpa kaset rusak, QC qc-suara.py.
 - Logo hanya sketsa D transparan menyesuaikan tema, tanpa background, bentuk asli jangan digambar ulang.
-- Tools berbobot penarik pengunjung, satu kategori, kata kunci pencarian, diganti-ganti jangan itu-itu terus.
 - Desain rumit tapi tersusun rapi, jangan minimalis. Mau yang terbaik bukan cepat.
 - Revisi nama berkas preview baru agar tidak kena cache.
-- Kanal: IG kolaborasi @adt.fth tanpa lagu, TikTok hashtag diketik satu per satu, YouTube Dayita ID, Facebook, Threads.
 
 ## Ide inovasi (sama dengan carousel, disaring Ita 24 Des 2026)
 - Setiap postingan naik level kualitas, inovasi seluas-luasnya.
