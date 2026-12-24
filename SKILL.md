@@ -4,7 +4,8 @@
 Setiap video baru kualitasnya wajib naik dari video sebelumnya, cari inovasi seluas-luasnya supaya yang melihat tidak bosan. Warna, tema, ikon, desain tidak sama berulang kali.
 
 ## Urutan kerja
-1. Tanya dulu ke Ita judul/topik video, atau Ita memberi judul lalu cari ide menarik.
+1. Tanya dulu ke Ita judul/topik video, atau berikan ide postingan yang sesuai niche. Judul lebih akademis dan bahasanya keren.
+2. Setelah judul ditetapkan, langsung menulis naskah.
 2. Cari video referensi motion graphic di Pinterest.
 3. Unduh video referensi lewat https://pindown.io/id2 (fallback: ekstrak mp4 dari HTML pin).
 4. Berikan berkas video referensi ke claude.ai (claude.ai tidak bisa membaca tautan).
